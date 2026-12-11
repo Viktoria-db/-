@@ -1,0 +1,6 @@
+cmake_minimum_required(VERSION 3.15)
+project(lab6 LANGUAGES CXX)
+find_package(Threads REQUIRED)
+add_executable(lab6 main.cpp)
+target_compile_features(lab6 PRIVATE cxx_std_20)
+target_link_libraries(lab6 PRIVATE Threads::Threads)
